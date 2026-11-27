@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Atama Cebimde – Gizlilik Politikası</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; margin: 0 auto; max-width: 46rem; padding: 1.25rem; font-size: 1.05rem; }
+  h1 { font-size: 1.6rem; line-height: 1.3; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { border: 1px solid #8884; padding: .5rem; text-align: left; vertical-align: top; }
+  .note { border-left: 4px solid #c77700; padding: .5rem 1rem; background: #c7770014; }
+  .ph { background: #ffd54f55; padding: 0 .2rem; }
+  nav, footer { font-size: .9rem; }
+</style>
+</head>
+<body>
+<nav><a href="./">Ana sayfa</a> · <a href="kullanim-sartlari.html">Kullanım Şartları</a></nav>
+
+<h1>Atama Cebimde – Gizlilik Politikası</h1>
+<p><strong>Yürürlük tarihi:</strong> 27.11.2026<br>
+<strong>Geliştirici:</strong> Fatih Ulutürk · <strong>İletişim:</strong> <span class="ph">&lt;BURAYA UYGULAMA İLETİŞİM E-POSTASI&gt;</span></p>
+
+<p class="note"><strong>Atama Cebimde resmî bir uygulama değildir.</strong> ÖSYM'nin, herhangi bir bakanlığın veya kamu kurumunun
+uygulaması değildir; bu kurumlarla bir bağı yoktur. İlanlar kamu kurumlarının herkese açık resmî duyurularından derlenir.</p>
+
+<h2>Kısaca</h2>
+<ul>
+  <li><strong>Hesap yok, giriş yok.</strong> Uygulamayı kullanmak için ad, e-posta veya telefon numarası istemeyiz.</li>
+  <li><strong>Kişisel verilerinizi toplamayız.</strong> KPSS profiliniz, puanlarınız, şehir ve kurum tercihleriniz, nitelik kodlarınız
+    ve favorileriniz <strong>yalnızca telefonunuzda</strong> saklanır; bize veya başka bir sunucuya gönderilmez.</li>
+  <li><strong>Reklam, analiz (istatistik) veya izleme aracı kullanmayız.</strong> Reklam kimliği ve cihaz kimliği okunmaz.</li>
+  <li><strong>Bildirimler telefonunuzda hazırlanır.</strong> Bildirim için sunucuya profil, cihaz kimliği veya bildirim belirteci gönderilmez.</li>
+  <li>İlanlar internetten okunurken telefonunuzun <strong>IP adresi</strong> teknik olarak sunucu sağlayıcımıza ulaşır (ayrıntı: bölüm 2).</li>
+</ul>
+
+<h2>1. Telefonunuzda saklanan bilgiler</h2>
+<table>
+  <tr><th>Bilgi</th><th>Neden</th><th>Nerede</th></tr>
+  <tr><td>KPSS profili (isteğe bağlı): öğrenim düzeyi, bölüm, nitelik kodları, KPSS puanları ve sınav yılı, tercih ettiğiniz şehir ve kurumlar</td>
+      <td>İlan şartlarını sizin için kontrol etmek ve size uygun görünen ilanları öne çıkarmak</td><td>Yalnızca telefonunuzda</td></tr>
+  <tr><td>Favori ilanlarınız</td><td>Takip ettiğiniz ilanları göstermek ve son başvuru hatırlatması yapmak</td><td>Yalnızca telefonunuzda</td></tr>
+  <tr><td>Bildirim ayarlarınız ve gönderilmiş bildirim kayıtları</td><td>Aynı bildirimi iki kez göndermemek, sessiz saatlere uymak</td><td>Yalnızca telefonunuzda</td></tr>
+  <tr><td>İlan önbelleği (herkese açık ilan bilgileri)</td><td>İnternet yokken de ilanları gösterebilmek</td><td>Yalnızca telefonunuzda</td></tr>
+</table>
+<ul>
+  <li>Bu bilgiler <strong>bulut yedeğine dahil edilmez</strong> ve başka bir telefona aktarılmaz.</li>
+  <li>Profilinizi istediğiniz zaman <strong>Profil → Verilerimi sil</strong> ile silebilirsiniz. Uygulamayı kaldırdığınızda tüm bu bilgiler
+    telefonunuzdan silinir.</li>
+  <li>"Uygun görünüyor" değerlendirmesi telefonunuzda, profilinizle ilan şartları karşılaştırılarak yapılır. Bu değerlendirme
+    <strong>bilgilendirme amaçlıdır</strong>; başvuru hakkı veya atama garantisi anlamına gelmez.</li>
+</ul>
+
+<h2>2. İnternetten okunan bilgiler ve IP adresi</h2>
+<p>Uygulama, yayındaki ilanları ve nitelik kodu listesini okumak için sunucumuza bağlanır. Sunucu, barındırma sağlayıcımız
+<strong>Supabase</strong> üzerindedir (sunucu konumu: Avrupa Birliği – Frankfurt). Bu bağlantı <strong>yalnızca okuma</strong> içindir ve şifreli (HTTPS) yapılır.</p>
+<ul>
+  <li>İsteklerde profiliniz, puanınız, şehriniz, nitelik kodlarınız, favorileriniz veya herhangi bir cihaz/reklam kimliği <strong>bulunmaz</strong>.
+    İstekte yalnızca herkes için aynı olan uygulama erişim anahtarı ve "yayındaki ilanları getir" gibi sabit sorgular bulunur.</li>
+  <li><strong>IP adresi:</strong> Her internet bağlantısında olduğu gibi, telefonunuzun o anki IP adresi teknik olarak barındırma sağlayıcısına
+    ulaşır. Supabase'in belgelerine göre sunucu istek kayıtları (log) IP adresini, istek zamanını ve IP adresinden çıkarılan yaklaşık konum
+    bilgisini (ülke/şehir) içerebilir. Bu kayıtlar, kullandığımız ücretsiz planda proje yönetim ekranında <strong>1 gün</strong> görünür
+    (ücretli bir plana geçersek bu süre en fazla 7 gün olur).</li>
+  <li>Supabase'in kendi güvenlik ve altyapı kayıtlarını ayrıca ne kadar süre sakladığı, belgelerinde sayısal olarak belirtilmemiştir;
+    bu konuda <a href="https://supabase.com/privacy" rel="noopener noreferrer">Supabase'in gizlilik politikası</a> geçerlidir.</li>
+  <li><strong>Biz</strong> IP adresini sizi tanımak, konumunuzu belirlemek, profil çıkarmak veya reklam amacıyla kullanmayız; profil
+    bilginizle veya başka bir bilgiyle eşleştirmeyiz ve ayrıca kaydetmeyiz. Zaten profil bilginiz sunucuya hiç gelmez.</li>
+  <li>Uygulama, açıldığında ve aşağı çekerek yenilediğinizde ilanları okur; ayrıca arka planda yaklaşık 3 saatte bir, yalnızca internet
+    bağlantısı varken ve pil düşük değilken yeni ilanları kontrol eder.</li>
+</ul>
+
+<h2>3. Bildirimler ve arka plan işleri</h2>
+<ul>
+  <li>Android 13 ve sonrasında bildirim göstermek için <strong>izniniz istenir</strong>; izin istenmeden önce ne için kullanılacağı açıklanır.
+    İzin vermezseniz uygulama normal çalışır, yalnızca bildirim gösterilmez.</li>
+  <li>Uygulama, Android'in arka plan iş planlayıcısını (<strong>WorkManager</strong>) iki iş için kullanır:
+    <ol>
+      <li><strong>İlan kontrolü</strong> (yaklaşık 3 saatte bir, yalnızca internet varken): yayındaki ilanları bölüm 2'de anlatıldığı gibi okur
+        ve telefonunuzdaki önbelleği günceller.</li>
+      <li><strong>Hatırlatma kontrolü</strong> (yaklaşık 6 saatte bir): internete hiç bağlanmaz; yalnızca telefonunuzdaki favorilere bakarak
+        son başvuru hatırlatmalarını hazırlar.</li>
+    </ol></li>
+  <li>"Profilinize uygun görünen yeni ilan" ve "son başvuru hatırlatması" bildirimleri <strong>telefonunuzda</strong>, telefonunuzdaki bilgilerle
+    hazırlanır. Eşleştirme sonucu, profiliniz ve bildirim kayıtları <strong>sunucuya gönderilmez</strong>. Bildirim için hiçbir bildirim
+    sunucusuna (ör. Firebase) kayıt olunmaz.</li>
+  <li>Bildirimleri <strong>Profil → Bildirim ayarları</strong> bölümünden kapatabilir, hatırlatma günlerini ve sessiz saatleri seçebilirsiniz.</li>
+</ul>
+
+<h2>4. Takvim, paylaşım ve bağlantılar</h2>
+<ul>
+  <li><strong>"Takvime ekle"</strong> dokunduğunuzda telefonunuzun takvim uygulaması açılır; kaydı siz onaylarsınız. Uygulama takviminize
+    erişmez ve takvim izni istemez.</li>
+  <li><strong>Paylaş</strong> dokunduğunuzda seçtiğiniz uygulamaya yalnızca ilan bilgisi gönderilir.</li>
+  <li>Resmî duyuru ve başvuru bağlantıları tarayıcıda açılır. Bu sitelerin gizlilik uygulamaları ilgili kurumların sorumluluğundadır.
+    Kamu alan adı (gov.tr vb.) olmayan bir bağlantı açılmadan önce uyarılırsınız.</li>
+</ul>
+
+<h2>5. Kullanılmayanlar</h2>
+<p>Reklam, analiz/istatistik, çökme raporlama, sosyal medya veya pazarlama aracı kullanılmaz. Konum, rehber, kamera, mikrofon,
+takvim veya dosya izni istenmez. Ödeme alınmaz.</p>
+<p>Google Play, ayarlarınızda tanılama verisi paylaşımı açıksa uygulama çökmeleri hakkında anonim ve toplu istatistikleri
+(Android vitals) geliştiriciye gösterebilir; bu, Google'ın kendi politikasına tabidir ve uygulama bu amaçla ek veri toplamaz.</p>
+
+<h2>6. Çocuklar</h2>
+<p>Uygulama, KPSS ve kamu personel alımlarıyla ilgilenen <strong>yetişkinler</strong> için tasarlanmıştır; çocuklara yönelik değildir.</p>
+
+<h2>7. Haklarınız (KVKK)</h2>
+<p>Uygulama sizi tanımlayan kişisel veri toplamadığı için sunucumuzda size ait bir profil veya hesap kaydı bulunmaz; telefonunuzdaki bilgiler
+tamamen sizin denetiminizdedir. Sunucu kayıtlarındaki IP adresleri bölüm 2'de belirtilen süreyle sınırlıdır. 6698 sayılı Kişisel Verilerin
+Korunması Kanunu kapsamındaki sorularınız ve başvurularınız için <span class="ph">&lt;BURAYA UYGULAMA İLETİŞİM E-POSTASI&gt;</span> adresine yazabilirsiniz.</p>
+
+<h2>8. Değişiklikler</h2>
+<p>Bu politika değişirse güncel sürüm bu sayfada yayımlanır ve yürürlük tarihi güncellenir. Uygulamanın veri uygulamalarında
+önemli bir değişiklik olursa (ör. ileride isteğe bağlı bir özellik için sunucuya veri gönderilmesi), bu özellik açıkça
+sizin onayınız alınmadan çalıştırılmaz.</p>
+
+<h2>9. İletişim</h2>
+<p>Fatih Ulutürk · <span class="ph">&lt;BURAYA UYGULAMA İLETİŞİM E-POSTASI&gt;</span></p>
+
+<footer><hr><p>Bu sayfa GitHub Pages üzerinde barındırılır; sayfada betik, çerez veya analiz aracı yoktur.
+<a href="./">Ana sayfa</a> · <a href="kullanim-sartlari.html">Kullanım Şartları</a></p></footer>
+</body>
+</html>
